@@ -2,59 +2,7 @@ from ._exceptions import InvalidFormat
 
 def get_edit_descriptor_obj(name):
     '''Returns a new object instance from a string'''
-    name = name.upper()
-    if name == 'A':
-        return A()
-    elif name == 'B':
-        return B()
-    elif name == 'BN':
-        return BN()
-    elif name == 'BZ':
-        return BZ()
-    elif name == ':':
-        return Colon()
-    elif name == 'D':
-        return D()
-    elif name == 'E':
-        return E()
-    elif name == 'EN':
-        return EN()
-    elif name == 'ES':
-        return ES()
-    elif name == 'F':
-        return F()
-    elif name == 'G':
-        return G()
-    elif name == 'H':
-        return H()
-    elif name == 'I':
-        return I()
-    elif name == 'L':
-        return L()
-    elif name == 'O':
-        return O()
-    elif name == 'P':
-        return P()
-    elif name =='S':
-        return S()
-    elif name == '/':
-        return Slash()
-    elif name == 'SP':
-        return SP()
-    elif name == 'SS':
-        return SS()
-    elif name == 'T':
-        return T()
-    elif name == 'TL':
-        return TL()
-    elif name == 'TR':
-        return TR()
-    elif name == 'X':
-        return X()
-    elif name == 'Z':
-        return Z()
-    else:
-        raise InvalidFormat('Expected an edit descriptor, got %s' % name)
+    pass
 
 # All the tokens defined in the F77 specification unless specified
 
@@ -77,7 +25,7 @@ class QuotedString(object):
     def __init__(self, char_string=None):
         self.char_string = char_string
     def get_width(self):
-        return len(self.char_string)
+        pass
     width = property(get_width)
     def __repr__(self):
         return '<QuotedString char_string=' + str(self.char_string) + '>'

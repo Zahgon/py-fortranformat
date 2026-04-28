@@ -36,30 +36,24 @@ class FortranRecordReader(object):
             return object.__eq__(self, other)
 
     def match(self, record):
-        try:
-            self.read(record)
-        except Exception:
-            return False
-        else:
-            return True
+        pass
 
     def read(self, record):
         '''
         Pass a string representing a FORTRAN record to obtain the relevant
         values
         '''
-        return _input(self._eds, self._rev_eds, record)
+        pass
 
     def get_format(self):
-        return self._format
+        pass
 
     def set_format(self, format):
-        self._format = format
-        self._parse_format()
+        pass
     format = property(get_format, set_format)
 
     def _parse_format(self):
-        self._eds, self._rev_eds = _parser(_lexer(self.format))
+        pass
 
 
 if __name__ == '__main__':

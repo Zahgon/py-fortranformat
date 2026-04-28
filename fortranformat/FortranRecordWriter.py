@@ -39,19 +39,18 @@ class FortranRecordWriter(object):
         Pass a list of values corresponding to the FORTRAN format specified
         to generate a string
         '''
-        return _output(self._eds, self._rev_eds, values)
+        pass
 
     def get_format(self):
-        return self._format
+        pass
 
     def set_format(self, format):
-        self._format = format
-        self._parse_format()
+        pass
 
     format = property(get_format, set_format)
 
     def _parse_format(self):
-        self._eds, self._rev_eds = _parser(_lexer(self.format))
+        pass
 
 
 if __name__ == '__main__':
